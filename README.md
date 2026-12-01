@@ -11,7 +11,7 @@ No API keys, no background service, no network. Needs Node 18+.
 ## Install
 
 ```bash
-git clone <this repo> claude-daybudget
+git clone https://github.com/kanugirik/claude-daybudget.git
 cd claude-daybudget
 node install.mjs                                   # hook + checkpoint skill + rules
 node install.mjs --park --keep caveman,humanizer   # optional: also park every other global skill
